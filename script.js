@@ -19,6 +19,8 @@ input.addEventListener("input", () => {
 
     if (result !== "") {
         span.textContent = result
+    } else {
+        span.textContent = "незнайоменць"
     }
 })
 
@@ -30,9 +32,11 @@ const inputValidation = document.querySelector("#validation-input")
 inputValidation.addEventListener("blur", () => {
     const min = parseInt(inputValidation.dataset.length)
     if (inputValidation.value.length >= min) {
-        inputValidation.style.border = "2px solid lime"
+        inputValidation.classList.add("valid")
+        inputValidation.classList.remove("invalid")
     } else {
-        inputValidation.style.border = "2px solid red"
+        inputValidation.classList.add("invalid")
+        inputValidation.classList.remove("valid")
     }
 })
 

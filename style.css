@@ -1,0 +1,14 @@
+.valid{
+    border: 2px solid lime;
+}
+
+.valid:focus{
+    border: 2px solid lime;
+}
+
+.invalid{
+    border: 2px solid red;
+}
+.invalid:focus{
+    border: 2px solid red;
+}
